@@ -29,8 +29,9 @@
       "data_license": "CC-BY-4.0",
       "data_license_source": "https://doi.org/10.3390/md17020081",
       "data_license_basis": "paper-license",
-      "evidence": "random forest root nodes hold 332 rows in all 700 trees, equal to the stored file; the cut is stated in the October record",
-      "note": "BBB+ / BBB- at the authors' published logBB cut-off of +0.1 (Plisson & Piggott, Mar Drugs 2019, 17, 81). Reproduces the paper's Table 3 split exactly: 127 CPSM+ and 205 CPSM- of 332 compounds. Random forest fitted on this table; eos3mk2's three outputs are three algorithms over the SAME data, so these three files are identical"
+      "evidence": "All 700 trees of the forest hold 332 rows, as in the stored file. The cut is stated in the October record.",
+      "note": "BBB+ / BBB- at the authors' published logBB cut-off of +0.1 (Plisson & Piggott, Mar Drugs 2019, 17, 81). Reproduces the paper's Table 3 split exactly: 127 CPSM+ and 205 CPSM- of 332 compounds. Random forest fitted on this table; eos3mk2's three outputs are three algorithms over the SAME data, so these three files are identical. The descriptors were scaled on all 448 compounds, including the 116 without a value.",
+      "confidence": "high"
     },
     {
       "name": "gbc_score",
@@ -49,8 +50,9 @@
       "data_license": "CC-BY-4.0",
       "data_license_source": "https://doi.org/10.3390/md17020081",
       "data_license_basis": "paper-license",
-      "evidence": "random forest root nodes hold 332 rows in all 700 trees, equal to the stored file; the cut is stated in the October record",
-      "note": "BBB+ / BBB- at the authors' published logBB cut-off of +0.1 (Plisson & Piggott, Mar Drugs 2019, 17, 81). Reproduces the paper's Table 3 split exactly: 127 CPSM+ and 205 CPSM- of 332 compounds. Gradient boosting fitted on this table; eos3mk2's three outputs are three algorithms over the SAME data, so these three files are identical"
+      "evidence": "All 300 boosting trees hold 332 rows, as in the stored file. The cut is stated in the October record.",
+      "note": "BBB+ / BBB- at the authors' published logBB cut-off of +0.1 (Plisson & Piggott, Mar Drugs 2019, 17, 81). Reproduces the paper's Table 3 split exactly: 127 CPSM+ and 205 CPSM- of 332 compounds. Gradient boosting fitted on this table; eos3mk2's three outputs are three algorithms over the SAME data, so these three files are identical. The descriptors were scaled on all 448 compounds, including the 116 without a value.",
+      "confidence": "high"
     },
     {
       "name": "logreg_score",
@@ -69,8 +71,9 @@
       "data_license": "CC-BY-4.0",
       "data_license_source": "https://doi.org/10.3390/md17020081",
       "data_license_basis": "paper-license",
-      "evidence": "random forest root nodes hold 332 rows in all 700 trees, equal to the stored file; the cut is stated in the October record",
-      "note": "BBB+ / BBB- at the authors' published logBB cut-off of +0.1 (Plisson & Piggott, Mar Drugs 2019, 17, 81). Reproduces the paper's Table 3 split exactly: 127 CPSM+ and 205 CPSM- of 332 compounds. Logistic regression fitted on this table; eos3mk2's three outputs are three algorithms over the SAME data, so these three files are identical"
+      "evidence": "The authors fitted the three models on the same table; this one saves no row count. The cut is stated in the October record.",
+      "note": "BBB+ / BBB- at the authors' published logBB cut-off of +0.1 (Plisson & Piggott, Mar Drugs 2019, 17, 81). Reproduces the paper's Table 3 split exactly: 127 CPSM+ and 205 CPSM- of 332 compounds. Logistic regression fitted on this table; eos3mk2's three outputs are three algorithms over the SAME data, so these three files are identical. The descriptors were scaled on all 448 compounds, including the 116 without a value.",
+      "confidence": "high"
     }
   ],
   "migration": {
